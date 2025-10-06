@@ -1,9 +1,9 @@
 public class Vehicle {
-    private long vehicleId;         // e.g., 101121
-    private String makeModel;       // e.g., "Ford Explorer"
-    private String color;           // e.g., "Red"
-    private int odometerReading;    // e.g., 45000
-    private float price;            // e.g., 13500.00f
+    private long vehicleId;         // 101121
+    private String makeModel;       // "Ford Explorer"
+    private String color;           // "Red"
+    private int odometerReading;    //45000
+    private float price;            //  13500.00f
 
     public Vehicle(long vehicleId, String makeModel, String color, int odometerReading, float price) {
         this.vehicleId = vehicleId;
